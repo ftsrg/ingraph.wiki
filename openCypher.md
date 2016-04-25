@@ -10,10 +10,13 @@
 
 * Generate the Eclipse project with `mvn eclipse:eclipse`.
 * In the `openCypher/tools/grammar` project, remove the erroneous entity from the **Build path**.
-* Move the `openCypher/grammar` files to the `src/main/test` directory of the `grammar` project.
-* **Java Compiler** | **Errors/Warnings** | **Deprecated and restricted API** | **Forbidden reference (access rule)**: **Warning**.
 
 #### Approach #2
 
 * Create a new Eclipse project in the `openCypher/tools/grammar/`.
 * The error in the `pom.xml` should be ignored by Eclipse.
+
+#### Common
+
+* Move the `openCypher/grammar` files to the `src/main/test` directory of the `grammar` project.
+* **Java Compiler** | **Errors/Warnings** | **Deprecated and restricted API** | **Forbidden reference (access rule)**: **Warning**.
