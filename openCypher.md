@@ -16,4 +16,4 @@
 #### Approach #2
 
 * Create a new Eclipse project in the `openCypher/tools/grammar/`.
-* The error in the **pom.xml** should be ignored by Eclipse.
+* The error in the `pom.xml` should be ignored by Eclipse.
