@@ -1,3 +1,5 @@
+# Use cases
+
 Some use cases for incremental graph queries.
 
 * **large graph:** has a large data model with 10M+ vertices/edges
@@ -16,7 +18,8 @@ Some use cases for incremental graph queries.
 | recommendation                     | ✓ | ✗ | ✓ | ✓ |
 | logistics                          | ✓ | ✓ | ✓ | ✗ |
 
-Sources:
+## Sources
+
 * [Neo4j Use Cases](https://neo4j.com/use-cases/)
 * [Graph Databases book](https://neo4j.com/book-graph-databases/)
 * [Train Benchmark paper](https://inf.mit.bme.hu/en/research/publications/train-benchmark-cross-technology-performance-evaluation-continuous-model-valid)
