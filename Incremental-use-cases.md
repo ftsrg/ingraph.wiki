@@ -5,8 +5,8 @@ Some use cases for incremental graph queries.
 * static graphs: the queries are formulated on the current "version" of the graph, i.e. time information (timestamps, time windows) are not required
 * FOL (first-order logic): the queries do not require construct outside first order logic (e.g. Dijkstra's algorithm cannot be expressed in FOL).
 
-| use case                           | large graph | quick response time | static graphs | first-order logic |
-| ---------------------------------- | :---------: | :-----------------: | :-----------: | :---------------: |
+| use case                           | large graph | quick response time | static graphs | FOL |
+| ---------------------------------- | :---------: | :-----------------: | :-----------: | :-: |
 | fraud detection                    | ✓ | ✓ | ✓ | ✓ |
 | static analysis                    | ✓ | ✓ | ✓ | ✓ |
 | infrastructure / anomaly detection | ✗ | ✓ | ✗ | ✓ |
