@@ -1,5 +1,3 @@
-## Use cases
-
 Some use cases for incremental graph queries.
 
 * **large graph:** has a large data model with 10M+ vertices/edges
