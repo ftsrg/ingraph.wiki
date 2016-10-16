@@ -1,3 +1,3 @@
 * [[Related work]]
 * [[Visualization]]
-* [[Incremental use cases]]
+* [[Use cases for incremental graph queries]]
