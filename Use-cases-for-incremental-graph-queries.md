@@ -1,9 +1,9 @@
 Some use cases for incremental graph queries.
 
-* **large graph:** has a large data model with 10M+ vertices/edges
-* **quick response time:** the query evaluation is required to be fast, e.g. less than a second
-* **static graphs:** the queries are formulated on the current "version" of the graph, i.e. time information (timestamps, time windows) are not required
-* **FOL (first-order logic):** the queries do not require construct outside first order logic (e.g. Dijkstra's algorithm cannot be expressed in FOL)
+* **large graph:** the use case has the possibility of a large data model with 10M+ vertices/edges.
+* **quick response time:** the query evaluation is required to be performed very quickly, e.g. in less than a second.
+* **static graphs:** the queries can be formulated on the current "version" of the graph, i.e. time information are not required (timestamps and time windows are not used – as opposed to event streams and complex event processing).
+* **FOL (first-order logic):** the queries do not require construct outside first order logic. For example, filtering and negation properties can expressed in first order logic, but Dijkstra's algorithm cannot.
 
 | use case                           | large graph | quick response | static graphs | FOL |
 | ---------------------------------- | :---------: | :------------: | :-----------: | :-: |
