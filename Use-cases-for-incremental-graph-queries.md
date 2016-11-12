@@ -7,14 +7,14 @@ Some use cases for incremental graph queries.
 
 | use case                           | large graph | quick response | static graphs | FOL |
 | ---------------------------------- | :---------: | :------------: | :-----------: | :-: |
+| model validation                   | ✓ | ✓ | ✓ | ✓ |
 | source code static analysis        | ✓ | ✓ | ✓ | ✓ |
 | fraud detection                    | ✓ | ✓ | ✓ | ✓ |
-| infrastructure / anomaly detection | ✗ | ✓ | ✗ | ✓ |
-| model validation                   | ✓ | ✓ | ✓ | ✓ |
 | model simulation                   | ✓ | ✓ | ✓ | ✓ |
+| infrastructure / anomaly detection | ✗ | ✓ | ✗ | ✓ |
 | runtime verification               | ✓ | ✓ | ? | ✓ |
 | recommendation                     | ✓ | ✗ | ✓ | ✓ |
-| logistics                          | ✓ | ✓ | ✓ | ✗ |
+| logistics (navigational patterns)  | ✓ | ✓ | ✓ | ✗ |
 
 ## Sources
 
